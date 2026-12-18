@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>京东影业影视传媒在线看_高清电影电视剧免费观看_在线影院平台</title>
+<meta name="description" content="京东影业影视传媒在线看官方平台，提供高清电影、剧集、综艺、动漫与纪录片在线观看，多端同步、会员权益与片单推荐，畅享流畅观影体验。">
+<meta name="keywords" content="京东影业影视传媒在线看,高清电影,在线影院,影视剧集,会员观影">
+<meta name="author" content="京东影业影视传媒在线看">
+<meta property="og:title" content="京东影业影视传媒在线看_高清电影电视剧免费观看_在线影院平台">
+<meta property="og:description" content="京东影业影视传媒在线看官方平台，高清电影、剧集、综艺、动漫与纪录片在线观看，多端同步，畅享流畅观影体验。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151a3a'/%3E%3Cpath d='M22 18v28l24-14z' fill='%23ff5c5c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#151a3a;
+  --brand-2:#232a5c;
+  --accent:#ff5c5c;
+  --accent-soft:#ffe9e9;
+  --gold:#f2b544;
+  --ink:#1b2033;
+  --ink-2:#4a5168;
+  --line:#e3e6f0;
+  --bg:#f6f7fb;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,26,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;z-index:999}
+.skip-link:focus{left:10px;top:10px}
+
+/* 顶部 */
+.topbar{background:var(--brand);color:#c9cfe8;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.45rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff}
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;flex:none}
+nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{padding:.45rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:#b93b3b}
+nav.main a.active{background:var(--brand);color:#fff}
+.actions{display:flex;align-items:center;gap:.5rem}
+.search{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.2rem .2rem .2rem .85rem}
+.search input{border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.85rem}
+.search button:hover{background:#e34b4b}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .6rem;font-size:1.1rem}
+
+/* 主视觉 */
+.hero{position:relative;background:linear-gradient(120deg,#10152f 0%,#1d2450 55%,#3a2358 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(255,92,92,.35),transparent 55%),radial-gradient(circle at 12% 82%,rgba(242,181,68,.22),transparent 50%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);letter-spacing:.5px}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:#cfd5ee;margin:1rem 0 1.6rem;font-size:1.02rem;max-width:38rem}
+.kw{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#ffe7b8;padding:.3rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e54848;transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,92,92,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-poster{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-poster .cap{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;background:linear-gradient(transparent,rgba(9,12,30,.92));font-size:.9rem}
+.hero-poster .cap b{display:block;font-size:1.02rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
+.stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.7rem .5rem;text-align:center}
+.stats b{display:block;font-size:1.25rem;color:var(--gold)}
+.stats span{font-size:.78rem;color:#c3c9e3}
+
+/* 通用板块 */
+section{padding:3.2rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);position:relative;padding-left:.85rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:6px;border-radius:6px;background:linear-gradient(var(--accent),var(--gold))}
+.sec-head p{color:var(--ink-2);font-size:.92rem;margin:.35rem 0 0 .85rem}
+.alt{background:var(--bg-2)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(21,26,58,.16);border-color:#d5dbef}
+
+/* 过滤标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .95rem;border-radius:999px;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 片单网格 */
+.grid-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.film{overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.25s}
+.film:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(21,26,58,.16)}
+.film .thumb{position:relative;overflow:hidden;background:#0f1330}
+.film .thumb img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:.4s}
+.film:hover .thumb img{transform:scale(1.06)}
+.tagline{position:absolute;top:.6rem;left:.6rem;background:rgba(255,92,92,.92);color:#fff;font-size:.72rem;padding:.15rem .55rem;border-radius:6px}
+.score{position:absolute;top:.6rem;right:.6rem;background:rgba(10,14,34,.72);color:var(--gold);font-size:.76rem;padding:.15rem .5rem;border-radius:6px;font-weight:700}
+.film .body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.film h3{font-size:1rem}
+.film p{font-size:.85rem;color:var(--ink-2);margin:0;flex:1}
+.meta{font-size:.78rem;color:#7b8299}
+.film .foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem}
+.mini{font-size:.8rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;color:var(--ink-2);transition:.2s}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.like{font-size:.8rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;color:var(--ink-2);transition:.2s;white-space:nowrap}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav.on{background:var(--gold);border-color:var(--gold);color:#2a2000}
+
+/* 特色三栏 */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{padding:1.5rem 1.4rem}
+.feature .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;background:linear-gradient(135deg,#eef1ff,#ffe9e9);margin-bottom:.9rem}
+.feature h3{font-size:1.1rem;margin-bottom:.5rem}
+.feature p{color:var(--ink-2);font-size:.9rem;margin:0}
+
+/* 影视资讯 */
+.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+.news-main,.news-side{padding:1.5rem}
+.news-list li{padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.news-list li:last-child{border-bottom:0}
+.news-list h3{font-size:1rem;margin-bottom:.25rem}
+.news-list h3 a:hover{color:var(--accent)}
+.news-list p{margin:0;font-size:.87rem;color:var(--ink-2)}
+.news-list time{font-size:.78rem;color:#8b92a8}
+.badge{display:inline-block;font-size:.72rem;background:var(--accent-soft);color:#b93b3b;border-radius:6px;padding:.05rem .45rem;margin-right:.4rem}
+
+/* 评分/口碑 */
+.rate-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.rate{padding:1.3rem 1.35rem}
+.rate .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.rate .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.rate .who b{font-size:.95rem;display:block}
+.rate .who span{font-size:.78rem;color:#8b92a8}
+.rate p{font-size:.89rem;color:var(--ink-2);margin:.4rem 0 0}
+.stars{color:var(--gold);font-size:.85rem;letter-spacing:1px}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq details[open]{border-color:#cfd7f0;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.9rem}
+
+/* 会员/CTA */
+.cta{background:linear-gradient(120deg,var(--brand),#3a2358);color:#fff;border-radius:22px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#cfd5ee;font-size:.94rem}
+.plan{display:grid;gap:.7rem}
+.plan .p{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem 1rem;font-size:.9rem}
+.plan .p b{color:var(--gold);font-size:1.05rem}
+
+/* 页脚 */
+footer.site{background:var(--brand);color:#c3c9e3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site li{font-size:.86rem;padding:.22rem 0}
+footer.site a:hover{color:var(--gold)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa2c4}
+
+/* 浮动按钮 */
+.floaters{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:70}
+.floaters button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);font-size:1rem;color:var(--brand);transition:.2s}
+.floaters button:hover{background:var(--brand);color:#fff}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1b2033;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.87rem;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .hero-poster{order:-1}
+  .three{grid-template-columns:1fr 1fr}
+  .news-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;border-radius:10px;padding:.6rem .8rem}
+  .burger{display:block}
+  .search input{width:6.5rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .three{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .topbar .wrap{font-size:.76rem}
+}
+@media (max-width:420px){
+  .search{display:none}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>京东影业影视传媒在线看</strong> · 高清正版片库，多端同步观影</span>
+    <span>客服热线 400-880-2026 · 每日 09:00–23:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="京东影业影视传媒在线看 首页">
+      <span class="mark">京影</span>
+      <span>京东影业影视传媒在线看</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#films">热播片库</a></li>
+        <li><a href="#strength">平台实力</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#voices">观众口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">会员开通</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <form class="search" role="search" id="searchForm">
+        <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="q" type="search" placeholder="搜索影片/剧集" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="kw">高清 · 无广告插播 · 4K 母版</span>
+        <h1>京东影业影视传媒在线看，<span>把影院搬回家</span></h1>
+        <p class="lead">京东影业影视传媒在线看汇聚电影、剧集、综艺、动漫与纪录片五大内容品类，依托自建分发节点与智能码率自适应技术，在手机、平板、电视与网页端之间无缝续播。无论是周末追一部高分犯罪片，还是陪家人看一场合家欢动画，都能在几秒内完成加载，享受接近影院质感的视听体验。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#films">立即浏览热播片库</a>
+          <a class="btn btn-ghost" href="#join">查看会员权益</a>
+        </div>
+        <div class="stats">
+          <div><b>12,800+</b><span>正版片源</span></div>
+          <div><b>4K</b><span>超清画质</span></div>
+          <div><b>0.8s</b><span>平均起播</span></div>
+          <div><b>98.6%</b><span>播放成功率</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="京东影业影视传媒在线看首页推荐影片《长夜将明》影院级剧照" loading="eager">
+        <figcaption class="cap"><b>本周主推 · 《长夜将明》</b>悬疑犯罪 · 4K 杜比音效 · 全集上线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="films" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>热播片库与精选片单</h2>
+          <p>按类型、热度与口碑多维筛选，快速找到今晚想看的那一部</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="影片类型筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="movie">电影</button>
+          <button class="chip" data-cat="series">剧集</button>
+          <button class="chip" data-cat="variety">综艺</button>
+          <button class="chip" data-cat="anime">动漫</button>
+          <button class="chip" data-cat="doc">纪录片</button>
+        </div>
+      </div>
+
+      <div class="grid-films" id="filmGrid">
+        <article class="film" data-cat="movie" data-title="长夜将明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=500&q=70" alt="电影《长夜将明》悬疑犯罪海报，京东影业影视传媒在线看独播" loading="lazy">
+            <span class="tagline">独播</span><span class="score">9.2</span>
+          </div>
+          <div class="body">
+            <h3>长夜将明</h3>
+            <p>一桩跨越十年的悬案，随着一封匿名信重新翻涌，刑警与法医在迷雾中寻找真相。</p>
+            <span class="meta">电影 · 悬疑犯罪 · 128 分钟</span>
+            <div class="foot">
+              <button class="like" data-n="1284">♥ 1284</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="series" data-title="城市微光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=500&q=70" alt="都市剧集《城市微光》主演剧照，京东影业影视传媒在线看全集" loading="lazy">
+            <span class="tagline">热播</span><span class="score">8.9</span>
+          </div>
+          <div class="body">
+            <h3>城市微光</h3>
+            <p>六个来自不同行业的年轻人，在深夜便利店与写字楼之间，拼出属于自己的生活答案。</p>
+            <span class="meta">剧集 · 都市情感 · 全 36 集</span>
+            <div class="foot">
+              <button class="like" data-n="963">♥ 963</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="variety" data-title="今夜有戏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598387993281-cecf8b71a8f8?auto=format&fit=crop&w=500&q=70" alt="综艺《今夜有戏》舞台现场，京东影业影视传媒在线看高清回放" loading="lazy">
+            <span class="tagline">每周更新</span><span class="score">8.6</span>
+          </div>
+          <div class="body">
+            <h3>今夜有戏</h3>
+            <p>实力演员与新生代同台飙戏，一镜到底的舞台挑战，考验临场反应与表演功底。</p>
+            <span class="meta">综艺 · 表演竞技 · 每周五 20:00</span>
+            <div class="foot">
+              <button class="like" data-n="542">♥ 542</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="anime" data-title="星海旅人">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=500&q=70" alt="动画《星海旅人》宇宙冒险画面，京东影业影视传媒在线看动漫专区" loading="lazy">
+            <span class="tagline">国漫</span><span class="score">9.0</span>
+          </div>
+          <div class="body">
+            <h3>星海旅人</h3>
+            <p>少年驾驶修补过的老旧飞船穿越碎星带，寻找传说中会歌唱的星球。</p>
+            <span class="meta">动漫 · 科幻冒险 · 全 24 集</span>
+            <div class="foot">
+              <button class="like" data-n="1107">♥ 1107</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="doc" data-title="手艺人的一天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509059852496-f3822ae057bf?auto=format&fit=crop&w=500&q=70" alt="纪录片《手艺人的一天》拍摄现场，京东影业影视传媒在线看纪实频道" loading="lazy">
+            <span class="tagline">纪实</span><span class="score">8.8</span>
+          </div>
+          <div class="body">
+            <h3>手艺人的一天</h3>
+            <p>镜头跟随十二位匠人，记录从清晨备料到深夜收工的完整工序与专注神情。</p>
+            <span class="meta">纪录片 · 人文纪实 · 12 集</span>
+            <div class="foot">
+              <button class="like" data-n="418">♥ 418</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="movie" data-title="海风与旧唱片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=500&q=70" alt="文艺电影《海风与旧唱片》海边场景，京东影业影视传媒在线看成片" loading="lazy">
+            <span class="tagline">口碑</span><span class="score">8.7</span>
+          </div>
+          <div class="body">
+            <h3>海风与旧唱片</h3>
+            <p>旧唱片店关门前的最后三十天，两位陌生客人用音乐交换各自未说出口的往事。</p>
+            <span class="meta">电影 · 文艺剧情 · 104 分钟</span>
+            <div class="foot">
+              <button class="like" data-n="735">♥ 735</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="series" data-title="无声证词">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=500&q=70" alt="律政剧《无声证词》剧照，京东影业影视传媒在线看剧集频道" loading="lazy">
+            <span class="tagline">新上线</span><span class="score">8.5</span>
+          </div>
+          <div class="body">
+            <h3>无声证词</h3>
+            <p>一名听障律师接手一起证据链断裂的案件，用现场测听结果重建案发过程。</p>
+            <span class="meta">剧集 · 律政悬疑 · 全 24 集</span>
+            <div class="foot">
+              <button class="like" data-n="688">♥ 688</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="variety" data-title="厨房里的远方">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=70" alt="美食综艺《厨房里的远方》食材特写，京东影业影视传媒在线看生活综艺" loading="lazy">
+            <span class="tagline">治愈</span><span class="score">8.4</span>
+          </div>
+          <div class="body">
+            <h3>厨房里的远方</h3>
+            <p>跟着三位主持人走遍六座小城，从菜市场到灶台，把地方味道端上城市餐桌。</p>
+            <span class="meta">综艺 · 美食旅行 · 全 10 期</span>
+            <div class="foot">
+              <button class="like" data-n="476">♥ 476</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="doc" data-title="深海之下">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=500&q=70" alt="自然纪录片《深海之下》海底生物画面，京东影业影视传媒在线看4K纪录片" loading="lazy">
+            <span class="tagline">4K HDR</span><span class="score">9.1</span>
+          </div>
+          <div class="body">
+            <h3>深海之下</h3>
+            <p>历时两年的水下拍摄，呈现三千米深处罕见生物的发光与迁徙瞬间。</p>
+            <span class="meta">纪录片 · 自然探索 · 6 集</span>
+            <div class="foot">
+              <button class="like" data-n="902">♥ 902</button>
+              <button class="mini fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="strength">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>为什么选择京东影业影视传媒在线看</h2>
+          <p>从内容引进、画面编码到播放体验，每一环都为观影稳定性服务</p>
+        </div>
+      </div>
+      <div class="three">
+        <article class="card feature">
+          <div class="ico">🎬</div>
+          <h3>片库覆盖广，更新节奏快</h3>
+          <p>平台围绕电影、剧集、综艺、动漫、纪录片五大类建立采买与首播通道，院线新片在窗口期结束后第一时间排播，热门剧集保持与播出方同步更新。每周固定发布新片索引，观众打开京东影业影视传媒在线看就能看到本周上线清单，无需在多个站点之间反复跳转。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico">⚡</div>
+          <h3>智能码率与边缘分发</h3>
+          <p>播放器会根据当前网络状况在 480P 至 4K 之间自动切换码率，弱网环境下优先保证连续性，宽带环境下自动解锁高画质。边缘节点分担热门内容的并发压力，在高清晚高峰时段依然保持较低的缓冲概率，暂停后恢复播放也能快速回到原进度。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico">📱</div>
+          <h3>多端续播与家庭共享</h3>
+          <p>同一账号可在手机、平板、网页与电视端登录，观看进度、收藏片单与追剧提醒自动同步。家庭成员可共享会员权益，各自保留独立的观看记录。儿童模式会过滤不适宜内容并限制单次时长，让亲子一起使用京东影业影视传媒在线看时更安心。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico">🔊</div>
+          <h3>多声道音轨与字幕版本</h3>
+          <p>重点影片提供普通话、原声双语种音轨，字幕支持简体、繁体和英文切换，尺寸与位置可自行调整。部分纪录片与音乐类内容附带 5.1 声道版本，配合家庭音响能够还原更完整的空间感，观影时不必再外接其他播放工具。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico">🛡️</div>
+          <h3>正版授权与内容合规</h3>
+          <p>所有片源均取得合法授权，片头片尾信息完整保留，不裁切画面也不植入贴片广告。平台对上传与引进内容执行多级审核，建立版权追溯记录，遇到投诉可快速定位处理，这也是京东影业影视传媒在线看坚持长期经营的基础。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico">🎁</div>
+          <h3>会员与积分双轨权益</h3>
+          <p>会员除解锁 4K 与提前观看权益外，还可积累观影积分用于兑换月度片库通行券与主题周边。积分可通过连续签到、完成片单任务、参与影评活动获得，让长期使用京东影业影视传媒在线看的观众有持续的获得感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>影讯动态与本周片单解析</h2>
+          <p>上线节奏、主创访谈与看点拆解，帮助观众快速决策</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="card news-main">
+          <h3 style="font-size:1.18rem;margin-bottom:.6rem"><span class="badge">头条</span>《长夜将明》4K 修复版上线，细节呈现成为讨论焦点</h3>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <p style="color:var(--ink-2);font-size:.92rem">经过逐帧修复与重新调色，《长夜将明》在京东影业影视传媒在线看上线 4K 版本。相比原版，暗部噪点明显减少，雨夜街巷的层次更加清晰，人物面部高光也不再溢出。导演在访谈中提到，本次修复并未改变原有构图，仅针对老胶片素材的划痕与闪烁做了处理，力求保留现场拍摄时的真实氛围。放映测试显示，在 4K 屏设备上，观众对关键线索道具的辨识度有可感知的提升。</p>
+          <ul class="news-list" style="margin-top:1rem">
+            <li>
+              <h3><a href="#films">《城市微光》更新至第 28 集，职场线迎来转折</a></h3>
+              <p>剧本把焦点从升职竞争转向团队磨合，几位主角的职业选择出现分歧。</p>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </li>
+            <li>
+              <h3><a href="#films">国漫《星海旅人》公布第二季计划</a></h3>
+              <p>制作方透露将延续手绘质感，同时加入更多太空航行的物理细节考据。</p>
+              <time datetime="2026-11-30">2026-11-30</time>
+            </li>
+            <li>
+              <h3><a href="#films">纪录片《深海之下》上线杜比音效版</a></h3>
+              <p>水下录音团队补录了鲸类低频声学素材，家庭影院设备下体验更完整。</p>
+              <time datetime="2026-11-28">2026-11-28</time>
+            </li>
+          </ul>
+        </article>
+        <aside class="card news-side">
+          <h3 style="font-size:1.05rem;margin-bottom:.5rem">本周热度风向</h3>
+          <p style="font-size:.9rem;color:var(--ink-2)">悬疑与律政题材在近期片单中占比上升，观众更关注线索严谨与人物动机完整。与此同时，美食旅行类综艺在周末时段保持稳定播放量，适合家庭共同观看。</p>
+          <ul class="news-list" style="margin-top:.6rem">
+            <li>
+              <h3 style="font-size:.95rem">类型占比</h3>
+              <p>悬疑 24% · 都市 21% · 纪实 17% · 动画 15% · 其他 23%</p>
+            </li>
+            <li>
+              <h3 style="font-size:.95rem">观看时段</h3>
+              <p>20:00–23:00 为高峰，午间 12:30 前后出现第二小高峰。</p>
+            </li>
+            <li>
+              <h3 style="font-size:.95rem">画质选择</h3>
+              <p>约 62% 的播放请求选择了 1080P 及以上清晰度。</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>观众口碑与社区点评</h2>
+          <p>来自长期用户的真实使用反馈，可作为选片参考</p>
+        </div>
+      </div>
+      <div class="rate-grid">
+        <article class="card rate">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="京东影业影视传媒在线看用户沈知远头像" loading="lazy">
+            <div><b>沈知远</b><span>影视爱好者 · 使用 2 年</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>最满意的是续播同步。地铁上用手机看到一半，回家打开电视直接接着放，字幕设置也跟着带过去。片库分类清楚，找片子比在几个 App 里来回切换省事得多。</p>
+        </article>
+        <article class="card rate">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="京东影业影视传媒在线看会员林骁头像" loading="lazy">
+            <div><b>林骁</b><span>会员用户 · 使用 1 年</span></div>
+          </div>
+          <div class="stars">★★★★☆</div>
+          <p>晚高峰看 4K 偶尔需要缓冲一两次，但切换码率很及时，基本不影响观感。纪录片专区是我最常逛的地方，自然题材的画质和音轨都比预期好。</p>
+        </article>
+        <article class="card rate">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="京东影业影视传媒在线看用户苏念头像" loading="lazy">
+            <div><b>苏念</b><span>亲子家庭用户</span></div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p>儿童模式帮了大忙，过滤掉不适合的内容之后，孩子可以自己找动画看。时长限制也提醒得比较温和，不会突然黑屏，家长设置起来很方便。</p>
+        </article>
+        <article class="card rate">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=70" alt="京东影业影视传媒在线看用户周牧头像" loading="lazy">
+            <div><b>周牧</b><span>影评创作者</span></div>
+          </div>
+          <div class="stars">★★★★☆</div>
+          <p>多音轨切换很实用，做拉片笔记时可以在原声和配音之间来回对比。希望以后能增加按导演、摄影指导检索的入口，对研究者会更友好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>关于京东影业影视传媒在线看的常见问题</h2>
+          <p>登录、播放、会员与设备相关的疑问集中解答</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>京东影业影视传媒在线看支持哪些设备观看？</summary>
+          <div class="ans">支持网页端、Android 与 iOS 手机和平板，以及主流智能电视与电视盒子。同一账号可在多台设备登录，观看进度、收藏片单与追剧提醒会自动同步。若更换设备，只需重新登录即可恢复此前记录。</div>
+        </details>
+        <details>
+          <summary>播放时clarification出现卡顿或黑屏怎么处理？</summary>
+          <div class="ans">建议先检查网络带宽是否稳定，然后在播放器设置中把清晰度手动调整为 1080P 或 720P 尝试。若仍无法播放，可清除浏览器缓存或切换至 App 端，并确认当前片源状态是否处于维护窗口。多数问题通过降低码率即可解决。</div>
+        </details>
+        <details>
+          <summary>会员权益包含哪些内容？</summary>
+          <div class="ans">会员可解锁全站 4K 与 HDR 画质、部分新片的提前观看资格、会员专属片单以及无限制收藏数量。同时享受跨端同步与离线缓存功能，并可用观影积分兑换月度片库通行券。</div>
+        </details>
+        <details>
+          <summary>为什么有些影片标注“即将上线”？</summary>
+          <div class="ans">标注“即将上线”的影片处于窗口期或排播准备阶段，具体时间会随版权方安排调整。建议加入追剧提醒，上线后系统会通过站内消息与短信通知，避免错过首播时段。</div>
+        </details>
+        <details>
+          <summary>如何反馈播放问题或内容建议？</summary>
+          <div class="ans">页面右侧悬浮入口提供反馈通道，可填写片名、播放时间与具体现象。客服会在工作时间内受理并给出处理进度，涉及版本问题通常会在下一次更新中修复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>开通会员，解锁完整观影体验</h2>
+          <p>会员可在京东影业影视传媒在线看享受 4K 画质、提前观看、离线缓存与跨端续播。开通后即时生效，支持随时查看权益到期时间与剩余可缓存次数，续费提醒会提前三天发送。</p>
+          <div class="btns" style="margin-top:1.2rem">
+            <a class="btn btn-primary" href="#films">先逛片库再决定</a>
+            <button class="btn btn-ghost" id="joinBtn" type="button">立即开通会员</button>
+          </div>
+        </div>
+        <div class="plan">
+          <div class="p"><span>月度会员 · 单设备</span><b>¥25</b></div>
+          <div class="p"><span>季度会员 · 双设备</span><b>¥68</b></div>
+          <div class="p"><span>年度会员 · 全家共享</span><b>¥238</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>京东影业影视传媒在线看</h3>
+        <p style="font-size:.86rem;margin:0">专注高清正版影视内容的在线观影平台，覆盖电影、剧集、综艺、动漫与纪录片五大品类，为不同终端提供稳定流畅的播放体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">热播片库</a></li>
+          <li><a href="#strength">平台实力</a></li>
+          <li><a href="#news">影讯动态</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">会员权益</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#films">片单推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>客服热线：400-880-2026</li>
+          <li>服务时间：每日 09:00–23:00</li>
+          <li>版权合作：bd@jd-film.example</li>
+          <li>内容举报：通过页面反馈入口提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 京东影业影视传媒在线看 · 页面内容为宣传展示用途</span>
+      <span>关键词：京东影业影视传媒在线看 · 高清电影 · 在线影院</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* 移动端导航折叠 */
+  var burger=$('#burger'), nav=$('#mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';}
+      $$('#mainNav a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=$('#toast'), timer=null;
+  function showToast(msg){
+    toast.textContent=msg; toast.classList.add('show');
+    clearTimeout(timer); timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 类型筛选 */
+  var chips=$$('#filters .chip');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on');
+      var cat=c.dataset.cat;
+      $$('#filmGrid .film').forEach(function(f){
+        var ok=(cat==='all'||f.dataset.cat===cat);
+        f.style.display=ok?'':'none';
+      });
+      showToast(cat==='all'?'已显示全部片源':'已筛选：'+c.textContent+' 类影片');
+    });
+  });
+
+  /* 搜索过滤 */
+  var form=$('#searchForm'), q=$('#q');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=q.value.trim().toLowerCase();
+    var films=$$('#filmGrid .film'), hit=0;
+    films.forEach(function(f){
+      var t=(f.dataset.title+' '+f.querySelector('p').textContent).toLowerCase();
+      var ok=!kw||t.indexOf(kw)>-1;
+      f.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    showToast(kw?('搜索“'+kw+'”找到 '+hit+' 部相关影片'):('已恢复全部 '+hit+' 部影片'));
+    if(kw&&hit===0){showToast('未找到匹配影片，试试“长夜”或“城市”');}
+  });
+
+  /* 点赞数字变化 */
+  $$('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.n,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on'); btn.dataset.n=n-1; btn.textContent='♥ '+(n-1);
+      }else{
+        btn.classList.add('on'); btn.dataset.n=n+1; btn.textContent='♥ '+(n+1);
+        showToast('已为这部影片点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  $$('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏片单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠（details 原生）并提示 */
+  $$('.faq details').forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        $$('.faq details').forEach(function(o){if(o!==d)o.open=false});
+      }
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  var shareBtn=$('#shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制，快去分享吧')},function(){showToast('分享链接：'+url)});
+    }else{showToast('分享链接：'+url);}
+  });
+
+  /* 会员入口提示 */
+  var joinBtn=$('#joinBtn');
+  joinBtn.addEventListener('click',function(){
+    showToast('会员开通入口即将开放，可先浏览片库体验');
+  });
+
+  /* 回到顶部 */
+  var toTop=$('#toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 导航高亮跟随滚动 */
+  var links=$$('#mainNav a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120, cur='#top';
+    ['#films','#strength','#news','#voices','#faq','#join'].forEach(function(id){
+      var el=$(id); if(el&&el.offsetTop<=pos)cur=id;
+    });
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===cur)});
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"京东影业影视传媒在线看",
+  "url":"https://www.jd-film.example/",
+  "description":"京东影业影视传媒在线看是提供高清电影、剧集、综艺、动漫与纪录片在线观看的影视平台。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"京东影业影视传媒在线看",
+    "logo":"https://www.jd-film.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jd-film.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"京东影业影视传媒在线看支持哪些设备观看？","acceptedAnswer":{"@type":"Answer","text":"支持网页端、Android 与 iOS 手机和平板，以及主流智能电视与电视盒子，同一账号可多端同步观看进度。"}},
+    {"@type":"Question","name":"会员权益包含哪些内容？","acceptedAnswer":{"@type":"Answer","text":"会员可解锁全站 4K 与 HDR 画质、部分新片提前观看、会员专属片单、跨端续播与离线缓存，并可用积分兑换片库通行券。"}},
+    {"@type":"Question","name":"播放出现卡顿或黑屏怎么处理？","acceptedAnswer":{"@type":"Answer","text":"检查网络稳定性并手动降低清晰度，必要时清除浏览器缓存或切换至 App 端，多数问题通过降低码率即可解决。"}}
+  ]
+}
+</script>
+</body>
+  </html>
